@@ -146,7 +146,7 @@ details p{padding:0 48px 26px 0;max-width:38em}
 .final h2{font-size:clamp(44px,7.2vw,112px);max-width:9.6em}
 .final p{font-size:clamp(17px,1.4vw,21px)}
 footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px 32px;padding-block:26px;font-size:15px;color:#d3daea}
-footer .logo{color:#fff}footer .lnk{margin-left:auto;padding:12px 0}
+footer .logo{color:#fff}footer .lnk{padding:12px 0}footer span{margin-right:auto}
 
 .float{position:fixed;z-index:15;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--ink);box-shadow:0 10px 26px rgba(5,10,26,.35);opacity:0;pointer-events:none;transform:translateY(14px);transition:opacity .25s,transform .25s}
 .float svg{width:29px;height:29px}.float.on{opacity:1;pointer-events:auto;transform:none}
@@ -176,6 +176,5 @@ footer .logo{color:#fff}footer .lnk{margin-left:auto;padding:12px 0}
   .final>div.wrap{align-content:start;gap:18px;padding-top:110px}
   .final{min-height:92svh}
   .final footer{background:linear-gradient(transparent,rgba(3,8,20,.85) 40%);max-width:none;padding-top:70px}
-  footer .lnk{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

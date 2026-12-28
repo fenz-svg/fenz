@@ -281,6 +281,7 @@ function Final() {
       <footer className="wrap">
         <b className="logo">Fenz</b>
         <span>© {new Date().getFullYear()} Fenz, desarrollo web digital. Todos los derechos reservados.</span>
+        <a className="lnk" href="privacidad.html">Privacidad</a>
         <Out className="lnk" href={IG}>Instagram</Out>
       </footer>
     </section>
