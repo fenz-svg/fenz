@@ -1,9 +1,6 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import FenzLanding from "./FenzLanding.jsx";
 
-createRoot(document.getElementById("root")).render(
-  <StrictMode>
-    <FenzLanding />
-  </StrictMode>
-);
+const root = document.getElementById("root");
+if (root.firstElementChild) hydrateRoot(root, <FenzLanding />);
+else createRoot(root).render(<FenzLanding />);

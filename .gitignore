@@ -1,3 +1,4 @@
 .claude/settings.local.json
 fenz-react/node_modules/
 fenz-react/dist/
+fenz-react/dist-ssr/
